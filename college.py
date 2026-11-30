@@ -6,10 +6,16 @@ class college:
     def display(self):
         print(f"Name of college : {self.college}")
         print(f"Course name: {self.course_name}")
-        print(f"Duration : {self.duration}")    
+        print(f"Duration : {self.duration}") 
+        print()   
 
 
 
 c1=college("Saraswati","BE",4)
+c2=college("AC Patil","BE",4)
+c3=college("Terna","BE",4)
+
 
 c1.display()
+c2.display()
+c3.display()
